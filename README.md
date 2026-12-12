@@ -80,6 +80,7 @@ A leitura das tabelas de ofertas é liberada apenas para usuários autenticados.
 
 - [Personas](01_refinamento/PERSONAS.md)
 - [Backlog do produto refinado (Etapa 2)](02_refinamento/PRODUCT_BACKLOG.md)
+- [Analise de sistemas](03_analise/analise_de_sistemas.md)
 
 ## 🚀 Como executar o projeto
 
