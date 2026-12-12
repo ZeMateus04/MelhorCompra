@@ -35,8 +35,8 @@ O projeto nasceu como trabalho do **Trabalho Acadêmico Integrado II (TAI II)** 
 - [x] Leitura dos panfletos com inteligência artificial, extraindo produtos e preços
 - [x] Armazenamento das ofertas em banco de dados, com histórico de panfletos
 - [x] Login e cadastro de usuários
-- [x] Comparação de preços entre supermercados
-- [x] Lista de produtos de interesse
+- [ ] Comparação de preços entre supermercados
+- [ ] Lista de produtos de interesse
 - [ ] Estimativa do gasto com combustível a partir do endereço de casa do usuário
 
 ## ⚙️ Como funciona
@@ -51,13 +51,13 @@ O projeto nasceu como trabalho do **Trabalho Acadêmico Integrado II (TAI II)** 
 
 | Camada | Tecnologia |
 | --- | --- |
-| Banco de dados | [Supabase](https://lqmvbsxhnbtpzbqppktf.supabase.co) (PostgreSQL) com RLS ativo |
+| Banco de dados | [Supabase](https://supabase.com/dashboard/project/lqmvbsxhnbtpzbqppktf) (PostgreSQL) com RLS ativo |
 | Autenticação | Supabase Auth |
 | Armazenamento de imagens | Supabase Storage |
 | Coleta de panfletos | Python + Selenium |
 | Leitura dos panfletos | API do Google Gemini (modelo Flash) |
 | Modelagem do banco | drawDB |
-| Aplicativo mobile | EXPO |
+| Aplicativo mobile | EXPO SNACK |
 
 ## 🗄️ Banco de dados
 
@@ -75,6 +75,11 @@ O banco possui 8 tabelas no schema `public`:
 | `lista_interesse` | Produtos que cada usuário quer acompanhar |
 
 A leitura das tabelas de ofertas é liberada apenas para usuários autenticados. A escrita nessas tabelas é feita somente pelo script de coleta, usando a chave de serviço (`service_role`).
+
+## 📚 Documentação
+
+- [Personas](01_refinamento/PERSONAS.md)
+- [Backlog do produto refinado (Etapa 2)](02_refinamento/PRODUCT_BACKLOG.md)
 
 ## 🚀 Como executar o projeto
 
@@ -97,16 +102,13 @@ cd icei-puc-minas-ppc-cc-tai-ii-202602-app-mobile-supermercado/src/coletor
 # Instale as dependências
 pip install -r requirements.txt
 ```
-
 Configure as variáveis de ambiente com a URL e a chave de serviço do Supabase e a chave da API do Gemini, e execute o script de coleta.
-
-### Aplicativo mobile
-
-<!-- Descreva aqui como instalar e rodar o app -->
 
 ## 👨‍💻 Colaboradores
 
-- Yuta Katagiri
-- Jose Mateus Francisco de Oliveira Paula
-- Felipe Teixeira Gonçalves de Oliveira
-- Leandro Aparecido de Oliveira
+| Integrante | Responsabilidades |
+| --- | --- |
+| Yuta Katagiri | Modelagem do banco de dados e das políticas de acesso, configuração da API para coleta de imagens e inserção dos dados no banco, e criação do script de coleta de informações |
+| Jose Mateus Francisco de Oliveira Paula | Front-end e back-end do aplicativo |
+| Felipe Teixeira Gonçalves de Oliveira | Documentação |
+| Leandro Aparecido de Oliveira | Estudo de caso e personas |
